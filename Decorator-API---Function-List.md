@@ -82,5 +82,5 @@ Returns decorator list for current function.
 
 **Arg1:** Full function name(with namespace)
 
-**Example:** ```q) .qudec.getDec[`..f]```
+**Example:** ```q) .qudec.getDecs[`..f]```
 </details>
