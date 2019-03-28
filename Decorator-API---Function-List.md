@@ -1,4 +1,5 @@
-### `dec`
+<details>
+<summary> dec </summary>
 
 Decorate the function. It will change `value` of the function.
 
@@ -8,9 +9,11 @@ Decorate the function. It will change `value` of the function.
 
 **Return:** void
 
-**Example:** q) .qudec.dec[\`..func1;\`.test.func2]
+**Example:** ```q) .qudec.dec[\`..func1;\`.test.func2]```
+</details>
 
-### `undec`
+<details>
+<summary>undec </summary> 
 
 Undecorate the function. If given an integer then will remove those many decorator functions from top of the list. If given symbol or symbol list then will remove those specific decorator functions from list.
 
@@ -21,8 +24,9 @@ Undecorate the function. If given an integer then will remove those many decorat
 **Return:** void
 
 **Example:** q) .qudec.undec[\`..func1;\`.test.func2]; .qudec.undec[\`..func1;2]
+</details>
 
-### `restore`
+<details><summary>restore</summary>
 
 Restore the original function by removing all decorators. It will also restore `value` of the function.
 
@@ -31,8 +35,9 @@ Restore the original function by removing all decorators. It will also restore `
 **Return:** void
 
 **Example:** q) .qudec.restore[\`..func1]
+</details>
 
-### `getOrigF`
+<details><summary> getOrigF </summary>
 
 Returns original decorated function name inside decorator functions.
 
@@ -43,8 +48,9 @@ Returns original decorated function name inside decorator functions.
 **Return:** symbol
 
 **Example:** 
+</details>
 
-### `getOrigA`
+<details><summary>getOrigA </summary>
 
 Returns original decorated function arguments name list inside decorator functions.
 
@@ -53,8 +59,9 @@ Returns original decorated function arguments name list inside decorator functio
 **Return:** symbol list
 
 **Example:** 
+</details>
 
-### `getOrigFD`
+<details><summary>getOrigFD </summary>
 
 Returns original decorated function definition(`value` output) inside decorator functions.
 
@@ -63,8 +70,9 @@ Returns original decorated function definition(`value` output) inside decorator 
 **Return:** list(value output)
 
 **Example:** q) .qudec.getOrigFD[`..f]
+</details>
 
-### `getDec`
+<details><summary>getDec</summary>
 
 Returns decorator list for current function.
 
@@ -73,3 +81,4 @@ Returns decorator list for current function.
 **Arg1:** Full function name(with namespace)
 
 **Example:** q) .qudec.getDec[`..f]
+</details>
