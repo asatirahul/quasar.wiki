@@ -74,7 +74,7 @@ Returns original decorated function definition(`value` output) inside decorator 
 **Example:** q) .qudec.getOrigFD[`..f]
 </details>
 
-<details><summary>getDec</summary>
+<details><summary>getDecs</summary>
 
 Returns decorator list for current function.
 
