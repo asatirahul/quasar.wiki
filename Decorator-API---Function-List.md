@@ -43,9 +43,7 @@ Restore the original function by removing all decorators. It will also restore `
 
 Returns original decorated function name inside decorator functions.
 
-**Arg1:** First argument of decorator function.
-
-**Arg2:** Second argument of decorator function.
+**Arg1:** list of both arguments of decorator function.
 
 **Return:** symbol
 
@@ -54,22 +52,22 @@ Returns original decorated function name inside decorator functions.
 
 <details><summary>getOrigA </summary>
 
-Returns original decorated function arguments name list inside decorator functions.
+Returns original decorated function arguments as list inside decorator functions.
 
-**Arg1:** second argument of decorator function.
+**Arg1:** list of both arguments of decorator function.
 
-**Return:** symbol list
+**Return:** list
 
 **Example:** 
 </details>
 
 <details><summary>getOrigFD </summary>
 
-Returns original decorated function definition(`value` output) inside decorator functions.
+Returns original decorated function definition.
 
 **Arg1:** Full function name(with namespace)
 
-**Return:** list(value output)
+**Return:** function
 
 **Example:** q) .qudec.getOrigFD[`..f]
 </details>
