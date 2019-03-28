@@ -23,7 +23,9 @@ Undecorate the function. If given an integer then will remove those many decorat
 
 **Return:** void
 
-**Example:** q) .qudec.undec[\`..func1;\`.test.func2]; .qudec.undec[\`..func1;2]
+**Example:** ```q) .qudec.undec[\`..func1;\`.test.func2]```
+
+             ```.qudec.undec[\`..func1;2]```
 </details>
 
 <details><summary>restore</summary>
@@ -34,7 +36,7 @@ Restore the original function by removing all decorators. It will also restore `
 
 **Return:** void
 
-**Example:** q) .qudec.restore[\`..func1]
+**Example:** ```q) .qudec.restore[\`..func1]```
 </details>
 
 <details><summary> getOrigF </summary>
@@ -80,5 +82,5 @@ Returns decorator list for current function.
 
 **Arg1:** Full function name(with namespace)
 
-**Example:** q) .qudec.getDec[`..f]
+**Example:** ```q) .qudec.getDec[`..f]```
 </details>
