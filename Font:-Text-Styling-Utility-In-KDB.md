@@ -1,5 +1,5 @@
 # Font
-_**Font**_ lets you style the output on console. It uses [ANSI Escape Codes](https://en.wikipedia.org/wiki/ANSI_escape_code) to style the output.
+_**Font**_ api lets you style the output on console. It uses [ANSI Escape Codes](https://en.wikipedia.org/wiki/ANSI_escape_code) to style the output.
 
 ### Install
 ---
