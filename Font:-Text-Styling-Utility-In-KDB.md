@@ -1,5 +1,5 @@
 # Font
-_**Font**_ api lets you style the output on console. It uses [ANSI Escape Codes](https://en.wikipedia.org/wiki/ANSI_escape_code) to style the output.
+_**Font**_ API lets you style(like colouring) the output on the console. It uses [ANSI Escape Codes](https://en.wikipedia.org/wiki/ANSI_escape_code) to style the output.
 
 ### Contents
 ---
@@ -17,11 +17,11 @@ _**Font**_ api lets you style the output on console. It uses [ANSI Escape Codes]
 
 Clone the package and include the file `font.q`.
 
-Namespace for this library is `.font`
+The namespace for this library is `.font`
 
 ### Usage Details
 ---
-This functionality can not be used with inbuilt `show` function. To use these styling functions, use the print function `color.print`. It is similar to `show` except it also support text styling on console.
+This functionality can not be used with inbuilt `show` function. To use these styling functions, use the print function `color.print`. It is similar to `show` except it also support text styling on the console.
 
 ### Quick Start Examples
 ---
@@ -29,8 +29,8 @@ This functionality can not be used with inbuilt `show` function. To use these st
 \ print error in red and bold
   q.font) print "Error: ", bold red "type"
 
-\ change background color of text to green
-  q.font) print greenbg "This is in green background"
+\ change background color of the text to green
+  q.font) print greenbg "This is in the green background"
 
 \ underline text "Font"
   q.font) print "This is ", underline["Font"], " api for coloring text."
@@ -75,7 +75,7 @@ This functionality can not be used with inbuilt `show` function. To use these st
 ---
 - `print` function displays the text with the applied styling features.
 - Text styling functions(example `bold`) should only be used with the function `print` to get the output font effect.
-- `print` function can also be used with normal values for the output like `show`. If input to `print` function has no styling function applied to it then `print` function switches to `show` function. (See example below)
+- `print` function can also be used with normal values for the output like `show`. If the input to `print` function has no styling function applied to it then `print` function switches to `show` function. (See example below)
 - If styling is disabled using [disableStyle](#disable-styling-feature) function, then `print` function switches to `show`. This can be useful when want to use the same code to print output to console for testing and to **log to file* in production. In latter case just disable the styling.
 
 **Examples**
@@ -96,9 +96,9 @@ This functionality can not be used with inbuilt `show` function. To use these st
 ---
 `disableStyle` function will disable the styling effects. This will make `print` function to work as `show`.
 
-This is useful when output needs to be written in log file like production logs.
+This is useful when output needs to be written in a log file like production logs.
 
-In this case `print red bold "Test"` will be same as `show "Test"`. It will ignore  the font styling functions red and bold.
+In this case, `print red bold "Test"` will be the same as `show "Test"`. It will ignore the font styling functions red and bold.
 ```q
   q.font) disableStyle[]
   q.font) print red bold "Test" / this will ignore red and bold and call show "Test". 
