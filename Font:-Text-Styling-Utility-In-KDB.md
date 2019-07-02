@@ -1,5 +1,5 @@
 # Font
-_**Font**_ API lets you style(like colouring) the output on the console. It uses [ANSI Escape Codes](https://en.wikipedia.org/wiki/ANSI_escape_code) to style the output.
+_**Font**_ API lets you style(like coloring) the output on the console. It uses [ANSI Escape Codes](https://en.wikipedia.org/wiki/ANSI_escape_code) to style the output.
 
 ### Contents
 ---
@@ -7,7 +7,7 @@ _**Font**_ API lets you style(like colouring) the output on the console. It uses
 - [Usage Details](#usage-details)
 - [Quick Start Examples](#quick-start-examples)
 - [Readymade Color Functions in API](#readymade-color-functions-in-api)
-- [Other Styling Effect Functions](#other-styling-effect-functions)
+- [Other Styling Functions](#other-styling-functions)
 - [Print Function](#print-function)
 - [Disable Styling Feature](#disable-styling-feature)
 - [Enable Styling Feature](#enable-styling-feature)
@@ -25,7 +25,7 @@ This functionality can not be used with inbuilt `show` function. To use these st
 
 ### Quick Start Examples
 ---
-```q
+```
 \ print error in red and bold
   q.font) print "Error: ", bold red "type"
 
@@ -54,7 +54,7 @@ This functionality can not be used with inbuilt `show` function. To use these st
 
 
 
-### Other Styling Effect Functions
+### Other Styling Functions
 ---
 | Style           	| Function         	| Support              	|
 |-----------------	|------------------	|----------------------	|
@@ -79,7 +79,7 @@ This functionality can not be used with inbuilt `show` function. To use these st
 - If styling is disabled using [disableStyle](#disable-styling-feature) function, then `print` function switches to `show`. This can be useful when want to use the same code to print output to console for testing and to **log to file* in production. In latter case just disable the styling.
 
 **Examples**
-```q
+```
   / print text with font style applied
   q.font) print red "Test"
 
@@ -99,7 +99,7 @@ This functionality can not be used with inbuilt `show` function. To use these st
 This is useful when output needs to be written in a log file like production logs.
 
 In this case, `print red bold "Test"` will be the same as `show "Test"`. It will ignore the font styling functions red and bold.
-```q
+```
   q.font) disableStyle[]
   q.font) print red bold "Test" / this will ignore red and bold and call show "Test". 
 ``` 
