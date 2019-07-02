@@ -1,7 +1,15 @@
 # Font
 _**Font**_ api lets you style the output on console. It uses [ANSI Escape Codes](https://en.wikipedia.org/wiki/ANSI_escape_code) to style the output.
 
-### Install
+### Contents
+---
+- [Setup](#Install)
+- [Usage Details](#usage-details)
+- [Quick Start Examples](#quick-start-examples)
+- [Readymade Color Functions in API](#readymade-color-functions-in-api)
+- [Other Styling Effect Functions](#other-styling-effect-functions)
+
+### Setup
 ---
 
 Clone the package and include the file `font.q`.
