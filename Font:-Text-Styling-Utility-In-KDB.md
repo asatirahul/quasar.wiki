@@ -29,7 +29,7 @@ This functionality can not be used with inbuilt `show` function. To use these st
 ```
 
 ### Readymade Color Functions in API
-
+---
 | Colour  	| Foreground Function 	| Background Function 	|
 |---------	|---------------------	|---------------------	|
 | black   	| black               	| blackbg             	|
@@ -42,8 +42,9 @@ This functionality can not be used with inbuilt `show` function. To use these st
 | white   	| white               	| whitebg               	|
 
 
-### Other Styling Effect Functions
 
+### Other Styling Effect Functions
+---
 | Style           	| Function         	| Support              	|
 |-----------------	|------------------	|----------------------	|
 | Bold            	| bold       	| Terminal Support     	|
