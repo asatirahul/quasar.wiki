@@ -56,9 +56,9 @@ This functionality can not be used with inbuilt `show` function. To use these st
 
 ### Other Styling Functions
 ---
-| Style           	| Function         	| Support              	|
+| Style           	| Function         	| Terminal Support              	|
 |-----------------	|------------------	|----------------------	|
-| Bold            	| bold       	| Terminal Support     	|
+| Bold            	| bold       	| Supported     	|
 | Faint           	| faint      	| Not widely supported 	|
 | Italic          	| italic     	| Supported            	|
 | Underline       	| underline  	| Supported            	|
