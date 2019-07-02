@@ -1,13 +1,32 @@
 # Font
 _**Font**_ lets you style the output on console. It uses [ANSI Escape Codes](https://en.wikipedia.org/wiki/ANSI_escape_code) to style the output.
 
-### Installing
+### Install
+---
+
 Clone the package and include the file `font.q`.
 
+Namespace for this library is `.font`
+
 ### Usage Details
+---
 This functionality can not be used with inbuilt `show` function. To use these styling functions, use the print function `color.print`. It is similar to `show` except it also support text styling on console.
 
 ### Quick Start Examples
+---
+```q
+\ print error in red and bold
+  q) print "Error: ", bold red "type"
+
+\ change background color of text to green
+  q) print greenbg "This is in green background"
+
+\ underline text "Font"
+  q) print "This is ", underline["Font"], " api for coloring text."
+
+\ Mix different styles
+  q) print blackbg[bold green "Info:"], blackbg[cyan "This is KDB Font Api."]
+```
 
 ### Readymade Color Functions in API
 
@@ -19,8 +38,8 @@ This functionality can not be used with inbuilt `show` function. To use these st
 | yellow  	| yellow              	| yellowbg            	|
 | blue    	| blue                	| bluebg              	|
 | magenta 	| magenta             	| magentabg           	|
-| cyan    	| cyan                	| cyan                	|
-| white   	| white               	| white               	|
+| cyan    	| cyan                	| cyanbg                	|
+| white   	| white               	| whitebg               	|
 
 
 ### Other Styling Effect Functions
