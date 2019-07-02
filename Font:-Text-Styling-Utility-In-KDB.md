@@ -9,20 +9,33 @@ This functionality can not be used with inbuilt `show` function. To use these st
 
 ### Quick Start Examples
 
-### Readymade Color Functions Provides in API
+### Readymade Color Functions in API
+
+| Colour  	| Foreground Function 	| Background Function 	|
+|---------	|---------------------	|---------------------	|
+| black   	| black               	| blackbg             	|
+| red     	| red                 	| redbg               	|
+| green   	| green               	| greenbg             	|
+| yellow  	| yellow              	| yellowbg            	|
+| blue    	| blue                	| bluebg              	|
+| magenta 	| magenta             	| magentabg           	|
+| cyan    	| cyan                	| cyan                	|
+| white   	| white               	| white               	|
+
 
 ### Other Styling Effect Functions
+
 | Style           	| Function         	| Support              	|
 |-----------------	|------------------	|----------------------	|
-| Bold            	| .font.bold       	| Terminal Support     	|
-| Faint           	| .font.faint      	| Not widely supported 	|
-| Italic          	| .font.italic     	| Supported            	|
-| Underline       	| .font.underline  	| Supported            	|
-| DoubleUnderline 	| .font.dunderline 	| Not widely supported 	|
-| Slow Blink      	| .font.sblink     	| Supported            	|
-| Fast Blink      	| .font.fblink     	| Not widely supported 	|
-| Reverse         	| .font.rev        	| Supported            	|
-| Crossed         	| .font.crossed    	| Not widely supported 	|
-| Framed          	| .font.framed     	| Not widely supported 	|
-| Encircled       	| .font.encircle   	| Not widely supported 	|
-| Overline        	| .font.overline   	| Not widely supported 	|
+| Bold            	| bold       	| Terminal Support     	|
+| Faint           	| faint      	| Not widely supported 	|
+| Italic          	| italic     	| Supported            	|
+| Underline       	| underline  	| Supported            	|
+| DoubleUnderline 	| dunderline 	| Not widely supported 	|
+| Slow Blink      	| sblink     	| Supported            	|
+| Fast Blink      	| fblink     	| Not widely supported 	|
+| Reverse         	| rev        	| Supported            	|
+| Crossed         	| crossed    	| Not widely supported 	|
+| Framed          	| framed     	| Not widely supported 	|
+| Encircled       	| encircle   	| Not widely supported 	|
+| Overline        	| overline   	| Not widely supported 	|
