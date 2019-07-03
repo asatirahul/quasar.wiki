@@ -12,6 +12,7 @@ _**Font**_ API lets you style(like coloring) the output on the console. It uses 
 - [Print Function](#print-function)
 - [Disable Styling Feature](#disable-styling-feature)
 - [Enable Styling Feature](#enable-styling-feature)
+- [Color Using 256 Color Codes](#color-using-256-color-codes)
 
 ### Setup
 ---
@@ -115,3 +116,14 @@ In this case, `print red bold "Test"` will be the same as `show "Test"`. It will
 ### Enable Styling Feature
 ---
 `enableStyling[]` will enable the styling feature.
+
+### Color Using 256 Color Codes
+---
+Api supports pre-defined set of 256 colors code which are very common in graphic cards and old vide devices.
+
+Below image shows all  256 color codes.
+
+| Function         	| Syntax       	| Example                                    	|
+|------------------	|--------------	|--------------------------------------------	|
+| foreground color 	| fg[code;msg] 	| fg[202;"Color using 256 color code table"] 	|
+| background color 	| bg[code;msg] 	| bg[202;"Color using 256 color code table"] 	|
