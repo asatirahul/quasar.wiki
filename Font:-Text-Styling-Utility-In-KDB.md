@@ -1,6 +1,7 @@
 # Font
 _**Font**_ API lets you style(like coloring) the output on the console. It uses [ANSI Escape Codes](https://en.wikipedia.org/wiki/ANSI_escape_code) to style the output.
 
+
 ### Contents
 ---
 - [Setup](#Install)
@@ -41,6 +42,10 @@ This functionality can not be used with inbuilt `show` function. To use these st
 
 ### Readymade Color Functions in API
 ---
+
+<img src="https://github.com/asatirahul/quasar/blob/master/images/color.png" width="500" height="300"/>
+
+
 | Colour  	| Foreground Function 	| Background Function 	|
 |---------	|---------------------	|---------------------	|
 | black   	| black               	| blackbg             	|
@@ -56,6 +61,9 @@ This functionality can not be used with inbuilt `show` function. To use these st
 
 ### Other Styling Functions
 ---
+<img src="https://github.com/asatirahul/quasar/blob/master/images/styles.png" width="300" height="100"/>
+
+
 | Style           	| Function         	| Terminal Support              	|
 |-----------------	|------------------	|----------------------	|
 | Bold            	| bold       	| Supported     	|
