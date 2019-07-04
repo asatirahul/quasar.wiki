@@ -13,6 +13,7 @@ _**Font**_ API lets you style(like coloring) the output on the console. It uses 
 - [Disable Styling Feature](#disable-styling-feature)
 - [Enable Styling Feature](#enable-styling-feature)
 - [Color Using 256 Color Codes](#color-using-256-color-codes)
+- [Color Using RGB Values](#color-using-rgb-values)
 
 ### Setup
 ---
@@ -127,3 +128,12 @@ Below image shows all  256 color codes.
 |------------------	|--------------	|--------------------------------------------	|
 | foreground color 	| fg[code;msg] 	| fg[202;"Color using 256 color code table"] 	|
 | background color 	| bg[code;msg] 	| bg[202;"Color using 256 color code table"] 	|
+
+### Color Using RGB Values
+---
+Api also provides function to set color using RGB values. Note that different terminal can have different RGB values for a color.
+
+| Function         	| Syntax       	| Example                                    	|
+|------------------	|--------------	|--------------------------------------------	|
+| foreground color 	| fgp[r g b;msg] 	| fgp[100 200 14;"Color using RGB values"] 	|
+| background color 	| bgp[r g b;msg] 	| bgp[100 200 14;"Color using RGB values"] 	|
