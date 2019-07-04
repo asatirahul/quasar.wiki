@@ -24,7 +24,7 @@ The namespace for this library is `.font`
 
 ### Usage Details
 ---
-This functionality can not be used with inbuilt `show` function. To use these styling functions, use the print function `color.print`. It is similar to `show` except it also support text styling on the console.
+This functionality can not be used with inbuilt `show` function. To use these styling functions, use the print function `.font.print`. It is similar to `show` except it also support text styling on the console.
 
 ### Quick Start Examples
 ---
