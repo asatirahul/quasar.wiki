@@ -15,6 +15,7 @@ _**Font**_ API lets you style(like coloring) the output on the console. It uses 
 - [Enable Styling Feature](#enable-styling-feature)
 - [Color Using 256 Color Codes](#color-using-256-color-codes)
 - [Color Using RGB Values](#color-using-rgb-values)
+- [Issue In Windows](#issue-in-windows)
 
 ### Setup
 ---
@@ -29,6 +30,9 @@ The namespace for this library is `.font`
 This API uses ANSI codes for styling the text and ANSI codes are not supported by all terminals provided by the different OS. Some terminals support only part of the full ANSI codes. Before using this API, check what ANSI codes are supported by your terminal.
 
 In general, Mac and Linux mostly support ANSI codes. Windows 10 new update has a support for ANSI codes which means Window PowerShell and Command Prompt now support this. There are also external programs available for windows which enables ANSI code support in windows. 
+
+If it's not working in Windows then check this section - [Issue In Windows](#issue-in-windows).
+
 ### Usage Details
 ---
 This functionality can not be used with inbuilt `show` function. To use these styling functions, use the print function `.font.print`. It is similar to `show` except it also support text styling on the console.
@@ -144,3 +148,17 @@ Api also provides function to set color using RGB values. Note that different te
 |------------------	|--------------	|--------------------------------------------	|
 | foreground color 	| fgp[r g b;msg] 	| fgp[100 200 14;"Color using RGB values"] 	|
 | background color 	| bgp[r g b;msg] 	| bgp[100 200 14;"Color using RGB values"] 	|
+
+
+### Issue In Windows
+---
+
+If terminal is printing the text with ANSI codes instead of applying the style then try running function `hardReset[]`. This will try to reset the state of terminal. This might also throw following error which can be ignored:
+
+```code
+'
+' is not recognized as an internal or external command,
+operable program or batch file.
+```
+
+After this try any styling function.
