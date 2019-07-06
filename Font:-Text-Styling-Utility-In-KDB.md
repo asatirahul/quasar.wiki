@@ -5,6 +5,7 @@ _**Font**_ API lets you style(like coloring) the output on the console. It uses 
 ### Contents
 ---
 - [Setup](#Install)
+- [OS support](#os-support)
 - [Usage Details](#usage-details)
 - [Quick Start Examples](#quick-start-examples)
 - [Readymade Color Functions in API](#readymade-color-functions-in-api)
@@ -22,6 +23,12 @@ Clone the package and include the file `font.q`.
 
 The namespace for this library is `.font`
 
+### OS Support
+---
+
+This API uses ANSI codes for styling the text and ANSI codes are not supported by all terminals provided by the different OS. Some terminals support only part of the full ANSI codes. Before using this API, check what ANSI codes are supported by your terminal.
+
+In general, Mac and Linux mostly support ANSI codes. Windows 10 new update has a support for ANSI codes which means Window PowerShell and Command Prompt now support this. There are also external programs available for windows which enables ANSI code support in windows. 
 ### Usage Details
 ---
 This functionality can not be used with inbuilt `show` function. To use these styling functions, use the print function `.font.print`. It is similar to `show` except it also support text styling on the console.
