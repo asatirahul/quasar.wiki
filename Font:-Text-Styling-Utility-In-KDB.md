@@ -131,9 +131,11 @@ In this case, `print red bold "Test"` will be the same as `show "Test"`. It will
 
 ### Color Using 256 Color Codes
 ---
-Api supports pre-defined set of 256 colors code which are very common in graphic cards and old vide devices.
+API supports the pre-defined set of 256 colors code which is very common in graphics cards and old video devices.
 
 Below image shows all  256 color codes.
+
+<img src="https://github.com/asatirahul/quasar/blob/master/images/256-color-code.jpg" width="1000" height="300"/>
 
 | Function         	| Syntax       	| Example                                    	|
 |------------------	|--------------	|--------------------------------------------	|
