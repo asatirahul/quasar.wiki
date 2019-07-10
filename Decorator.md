@@ -43,8 +43,11 @@ Decorators functions are applied in reverse order. Last function in the decorato
     
 ```
 
-#### Remove a Decorator Function By Name
+
+#### Undecorate - Remove a Decorator Function By Name
 Removes the mentioned decorator function from the list of decorator functions to apply on an original function.
+
+This is useful to remove any decorator function which will stop executing it on an original function. The function does not need to be the first or last function.
 
 ###### Example: Remove timef function from example mentioned in section- Decorate using multiple functions
 ```
@@ -57,13 +60,27 @@ Removes the mentioned decorator function from the list of decorator functions to
     
 ```
 
-#### Remove multiple Decorator Functions By Name
+#### Undecorate - Remove multiple Decorator Functions By Name
 Accepts list of decorator functions to stop executing on an original function.
 
 ###### Example: Remove timef and .log.info function from example mentioned in section- Decorate using multiple functions
 ```
     q) f:{[a;b]a*b}  / original function
     q) .qudec.undec[`..f;`..timef`.log.info]  / remove timef and .log.info function from decorators list of f .
+    q) f[3;4]
+      12
+    
+```
+
+#### Undecorate - Remove first N Decorator Functions
+Accepts a number and will remove those many decorator functions from top(which executes first) of the list of functions to apply on an original function.
+
+This is useful to remove top 'n' functions directly without mentioning the name which shortens the code.
+
+###### Example: Remove timef and .log.info function from example mentioned in section- Decorate using multiple functions
+```
+    q) f:{[a;b]a*b}  / original function
+    q) .qudec.undec[`..f;2]  / remove top 2 functions .log.info and timef from decorators list of f .
     q) f[3;4]
       12
     
