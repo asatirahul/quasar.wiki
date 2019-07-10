@@ -1,6 +1,7 @@
 # Font
 _**Font**_ API lets you style(like coloring) the output on the console. It uses [ANSI Escape Codes](https://en.wikipedia.org/wiki/ANSI_escape_code) to style the output.
 
+<img src="https://github.com/asatirahul/quasar/blob/master/images/font_header.png" width="500" height="100"/>
 
 ### Contents
 ---
