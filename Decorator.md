@@ -3,6 +3,7 @@
 ---
 
 #### Decorate using single function
+###### Function: dec[original function; decorator function]
 ###### Example: Time the Function
 ```
     q) f:{[a;b]a*b}  / original function
@@ -19,6 +20,7 @@
 ```
 
 #### Decorate using multiple functions
+###### Function: dec[original function; list of decorator functions]
 ###### Example: Logging and timing the Function
 
 Decorators functions are applied in reverse order. Last function in the decorator list will be executed first and so on.
@@ -49,6 +51,7 @@ Removes the mentioned decorator function from the list of decorator functions to
 
 This is useful to remove any decorator function which will stop executing it on an original function. The function does not need to be the first or last function.
 
+###### Function: undec[original function; decorator function]
 ###### Example: Remove timef function from example mentioned in section- Decorate using multiple functions
 ```
     q) f:{[a;b]a*b}  / original function
@@ -63,6 +66,7 @@ This is useful to remove any decorator function which will stop executing it on 
 #### Undecorate - Remove multiple Decorator Functions By Name
 Accepts list of decorator functions to stop executing on an original function.
 
+###### Function: undec[original function; list of decorator functions]
 ###### Example: Remove timef and .log.info function from example mentioned in section- Decorate using multiple functions
 ```
     q) f:{[a;b]a*b}  / original function
@@ -77,6 +81,7 @@ Accepts a number and will remove those many decorator functions from top(which e
 
 This is useful to remove top 'n' functions directly without mentioning the name which shortens the code.
 
+###### Function: undec[original function; number]
 ###### Example: Remove timef and .log.info function from example mentioned in section- Decorate using multiple functions
 ```
     q) f:{[a;b]a*b}  / original function
