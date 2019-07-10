@@ -2,8 +2,8 @@
 ### Examples
 ---
 
-### Decorate using single function
-**Example: Time the Function**
+#### Decorate using single function
+###### Example: Time the Function
 ```
     q) f:{[a;b]a*b}  / original function
     q) / timer function to decorate f
@@ -18,8 +18,8 @@
     
 ```
 
-### Decorate using multiple functions
-**Example: Logging and timing the Function**
+##### Decorate using multiple functions
+###### Example: Logging and timing the Function
 
 Decorators functions are applied in reverse order. Last function in the decorator list will be executed first and so on.
 ```
