@@ -129,3 +129,28 @@ When used inside decorator function, it returns the arguments passed to the call
     q) "Arguments to Called Function: 3 4"
        12
 ```
+
+#### Get Function original definition
+Returns the original definition of a function before the application of any decorator function.
+
+###### Function: getOrigFD[function name]
+###### Example
+```
+    q) info:{show raze "Arguments to Called Function:",.Q.s1 .qudec.getOrigA[(x;y)]; x . y}
+    q) f: {[a;b]a*b}  / original function
+    q) .qudec.dec[`..f;`..info] / decorate
+    q) .qudec.getOrigFD[`..f]
+     {[a;b] a*b}
+```
+
+#### Get List of Decorators Functions
+Returns list of decorators functions currently active on a function.
+###### Function: getDecs[function name]
+###### Example
+```
+    q) info:{show raze "Arguments to Called Function:",.Q.s1 .qudec.getOrigA[(x;y)]; x . y}
+    q) f: {[a;b]a*b}  / original function
+    q) .qudec.dec[`..f;`..info] / decorate
+    q) .qudec.getDecs[`..f]
+     ,`..info
+```
