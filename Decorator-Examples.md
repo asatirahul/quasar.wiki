@@ -1,3 +1,4 @@
+* [Decorate using single function](#decorate-using-single-function)
 
 ### Examples
 ---
@@ -89,4 +90,42 @@ This is useful to remove top 'n' functions directly without mentioning the name 
     q) f[3;4]
       12
     
+```
+
+#### Restore- Restores function to original definition
+Removes all decorators for the function and restores the code to original form with the original context like variable namespace scopes.
+
+###### Function: restore[original function]
+###### Example: Restore function f from example mentioned in section- Decorate using multiple functions
+```
+    q) .qudec.restore[`..f]  
+    q) / f code will be {[a;b]a*b}  / original function
+    
+```
+#### Get Original Function Name Inside Decorators
+Returns the called function name inside any decorator decorator from applied decorator chain. It is useful for example logging purpose.
+
+###### Function: getOrigF[(x;y)] / x and y are the default inputs to decorator function.
+###### Example
+```
+    q) info:{show "Executing Function: ",string .qudec.getOrigF[(x;y)]; x . y}
+    q) f: {[a;b]a*b}  / original function
+    q) .qudec.dec[`..f;`..info] / decorate
+    q) f[3;4]
+    q) "Executing Function: ..f"
+       12
+```
+
+#### Get Original Arguments Inside Decorators
+When used inside decorator function, it returns the arguments passed to the callee . It is useful for example logging purpose or to implement decision logic based on argument values.
+
+###### Function: getOrigA[(x;y)] / x and y are the default inputs to decorator function.
+###### Example
+```
+    q) info:{show raze "Arguments to Called Function:",.Q.s1 .qudec.getOrigA[(x;y)]; x . y}
+    q) f: {[a;b]a*b}  / original function
+    q) .qudec.dec[`..f;`..info] / decorate
+    q) f[3;4]
+    q) "Arguments to Called Function: 3 4"
+       12
 ```
