@@ -1,4 +1,13 @@
 * [Decorate using single function](#decorate-using-single-function)
+* [Decorate using multiple functions](#decorate-using-multiple-functions)
+* [Undecorate - Remove a Decorator Function By Name](#undecorate---remove-a-decorator-function-by-name)
+* [Undecorate - Remove multiple Decorator Functions By Name](#undecorate---remove-multiple-decorator-functions-by-name)
+* [Undecorate - Remove first N Decorator Functions](#undecorate---remove-first-n-decorator-functions)
+* [Restore- Restores function to original definition](#restore--restores-function-to-original-definition)
+* [Get Original Function Name Inside Decorators](#get-original-function-name-inside-decorators)
+* [Get Original Arguments Inside Decorators](#get-original-arguments-inside-decorators)
+* [Get Function original definition](#get-function-original-definition)
+* [Get List of Decorators Functions](#get-list-of-decorators-functions)
 
 ### Examples
 ---
