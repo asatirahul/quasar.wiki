@@ -25,9 +25,9 @@ Decorator can have any valid KDB code inside it. Only important thing is that it
 
 ```
     q) my_decorator:{ 
-           // some code before the next function call
+           // write some code here before the next function call
            result: x . y // apply input function to input args
-          // some code after the next function call
+          // write some code here after the next function call
           result  // Return - Always return this result 
         }
 ```
