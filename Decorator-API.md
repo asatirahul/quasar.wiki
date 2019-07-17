@@ -9,6 +9,8 @@ Decorator in simple way is a function which extends the other functions behaviou
 * [Writing a Decorator](#writing-a-decorator)
 * [Decorators Execution Order](#decorators-execution-order)
 * [Quick Start Examples](https://github.com/asatirahul/quasar/wiki/Decorator-Examples)
+* [Use Cases](#use-cases)
+    * [Logging Table Updates](#logging-table-updates)
 
 #### Writing a Decorator
 ---
@@ -49,4 +51,21 @@ If there are multiple decorators applied to a function either in one call or mul
     "Decorator 2"
     "Decorator 1"
     7
+```
+
+#### Use Cases
+Some examples where decorators might be useful.
+
+##### Logging Table Updates
+```
+  q) upd:{[tbl;data] tbl insert data}
+  q) .log.info:{args:.qudec.getOrigA (x;y);
+                show "Updating table:",string args 0;
+                show "Total number of rows to insert:",string count args 1;
+                x . y  }
+  q) .qudec.dec[`..upd;`.log.info]
+  q)upd[`trade;data]
+  "Updating table:trade"
+  "Total number of rows to insert:2"
+  4 5
 ```
