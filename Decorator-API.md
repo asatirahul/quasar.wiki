@@ -7,6 +7,7 @@ Decorator in simple way is a function which extends the other functions behaviou
 #### Contents
 ---
 * [Writing a Decorator](#writing-a-decorator)
+* [Decorators Execution Order](#decorators-execution-order)
 * [Quick Start Examples](https://github.com/asatirahul/quasar/wiki/Decorator-Examples)
 
 #### Writing a Decorator
@@ -30,4 +31,22 @@ Decorator can have any valid KDB code inside it. Only important thing is that it
           // write some code here after the next function call
           result  // Return - Always return this result 
         }
+```
+
+#### Decorators Execution Order
+---
+If there are multiple decorators applied to a function either in one call or multiple calls, then the last applied decorator function will be executed first and then second last and so on. At the last, original wrapped function will be called.
+
+###### Example
+```
+    q) dec1:{show "Decorator 1"; x . y}
+    q) dec2:{ show "Decorator 2"; x . y}
+    q) f:{x+y}
+    q).qudec.dec[`..f;`..dec1]
+    q).qudec.dec[`..f;`..dec2]
+    q) // or single call equivalent- .qudec.dec[`..f;`..dec1`..dec2]
+    q)f[3;4]
+    "Decorator 2"
+    "Decorator 1"
+    7
 ```
