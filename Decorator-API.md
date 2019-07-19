@@ -59,11 +59,11 @@ Some examples where decorators might be useful.
 
 ##### Logging Table Updates
 ```
+  q) upd:{[tbl;data] tbl insert data}
   q) .log.info:{args:.qudec.getOrigA (x;y);
                 show "Updating table:",string args 0;
                 show "Total number of rows to insert:",string count args 1;
                 x . y  }
-  q) upd:{[tbl;data] tbl insert data}
   q) .qudec.dec[`..upd;`.log.info]
   q)upd[`trade;data]
   "Updating table:trade"
@@ -73,12 +73,12 @@ Some examples where decorators might be useful.
 
 ##### Timing Functions
 ```
+  q) get_trade_data:{[s] select from trade where sym=s}
   q).log.time:{ fname:.Q.s1 .qudec.getOrigF (x;y);
                 a:.z.t;
                 r: x .  y;
                 show "Time taken to execute function:",fname," is ",string[`int$.z.t-a]," milli seconds.";
                 r}
-  q) get_trade_data:{[s] select from trade where sym=s}
   q).qudec.dec[`..get_trade_data;`.log.time]
   q)get_trade_data[`VOD.l]
   "Time taken to execute function:`..get_trade_data is 0 milli seconds."  
